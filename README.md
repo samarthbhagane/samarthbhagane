@@ -1,16 +1,29 @@
-## Hi there 👋
+Hi, I'm Samarth Bhagane 👋
+I'm a Full Stack Python Developer passionate about building real-world web applications.
 
-<!--
-**samarthbhagane/samarthbhagane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Skills
+Backend: Python, Django, Flask
+Frontend: HTML, CSS, JavaScript
+Database: SQLite, MySQL
+Tools: Git, GitHub, VS Code
+Concepts: REST APIs, Authentication, CRUD, MVC
+💻 Projects
+🚗 End-to-End Lane Detection System
 
-Here are some ideas to get you started:
+Developed an autonomous driving assistance module for accurate road lane detection
+Implemented image preprocessing using OpenCV
+Applied Canny Edge Detection for edge extraction
+Used Hough Transform to detect and track lane lines
+Designed to support ADAS features such as Lane Departure Warning (LDW) and Lane Keep Assist (LKA)
+Focused on improving road safety, reducing accidents, and enhancing driving comfort
+🎵 Spotify Clone
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Flask backend
+Responsive UI
+SQLite database
+📚 Currently Learning
+Django REST Framework (DRF)
+API development & deployment
+📫 Connect with Me
+GitHub: https://sambhagane156.github.io/Samarth-Bhagane/
+⭐ Always learning and improving
