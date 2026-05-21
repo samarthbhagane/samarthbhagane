@@ -105,7 +105,7 @@ class Samarth:
 
 *Open to collaborating on interesting Python & web projects!*
 
-[![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-000000?style=for-the-badge)](https://sambhagane156.github.io/Samarth-Bhagane/)
+[![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-000000?style=for-the-badge)](https://samarthbhagane15.github.io/Samarth-Bhagane/)
 
 ---
 
