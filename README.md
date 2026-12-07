@@ -12,7 +12,7 @@
 ### `> Full Stack Python Developer`
 #### Building real-world web applications, one commit at a time.
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-000000?style=for-the-badge&logoColor=white)](https://samarthbhagane15.github.io/Samarth-Bhagane/)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-000000?style=for-the-badge&logoColor=white)](https://samarthbhagane.github.io/Samarth-Bhagane/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/samarthbhagane15)
 
 </div>
